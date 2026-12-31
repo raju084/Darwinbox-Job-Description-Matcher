@@ -9,9 +9,12 @@ __pycache__/
 frontend/node_modules/
 frontend/dist/
 
-# Submission archive
+# Submission archive & Vercel
 resume-jd-matcher-submission.zip
+.vercel/
 
 # OS / IDE
 .DS_Store
 Thumbs.db
+
+.vercel

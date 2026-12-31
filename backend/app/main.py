@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Optional
 
 from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 
 from app.matcher import analyze_match
 from app.pdf_parser import ParsedDocument, parse_text_resume, parse_uploaded_file
@@ -90,3 +92,9 @@ async def match_resume_and_jd(
         gemini_api_key=x_gemini_api_key,
     )
     return result
+
+
+# Serve built React frontend in production (e.g., Vercel) when frontend/dist exists
+_FRONTEND_DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"
+if _FRONTEND_DIST.is_dir():
+    app.mount("/", StaticFiles(directory=str(_FRONTEND_DIST), html=True), name="frontend")
