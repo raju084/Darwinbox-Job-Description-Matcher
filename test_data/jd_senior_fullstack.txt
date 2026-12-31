@@ -1,0 +1,16 @@
+Senior Full-Stack Engineer (Python & React)
+
+About the Role
+We are looking for a Senior Full-Stack Engineer with 4+ years of experience to build high-throughput HR & workflow automation products.
+
+Required Qualifications
+- 4+ years of production experience with Python (FastAPI or Django) and TypeScript / React
+- Strong database design skills with PostgreSQL and Redis
+- Experience designing REST APIs and Microservices
+- Hands-on experience with Docker, Kubernetes, and AWS
+- Automated testing with Pytest and Jest, plus CI/CD pipelines (GitHub Actions)
+
+Nice to Have
+- Experience with GraphQL or Apache Kafka
+- Familiarity with LLMs / GenAI integrations (RAG, Gemini, OpenAI)
+- Observability tools like Datadog or OpenTelemetry

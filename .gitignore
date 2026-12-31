@@ -1,0 +1,17 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Submission archive
+resume-jd-matcher-submission.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db

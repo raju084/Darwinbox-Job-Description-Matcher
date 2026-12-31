@@ -1,0 +1,11 @@
+Platform Backend Engineer
+
+Requirements
+- 3+ years of experience in Python and FastAPI
+- Production experience with PostgreSQL, Redis, and Apache Kafka
+- Cloud infrastructure with AWS, Docker, Kubernetes, and Terraform
+- Strong testing discipline with Pytest and CI/CD
+
+Preferred Skills
+- Go (Golang) for high-concurrency workers
+- Observability with Prometheus and Grafana
