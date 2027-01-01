@@ -1,7 +1,7 @@
 # Resume vs. Job Description Matcher
 
 > **Live Demo App:** https://darwinbox-jd-matcher.vercel.app  
-> **Video Demo:** *(Add your 2-minute Loom/Drive recording link here if required, or test directly on the Live Demo App above using the files in [`test_data/`](test_data/))*
+> **Video Demo:** [Demo Video.mp4](Demo%20Video.mp4) (2-minute walkthrough covering normal run + edge-case PDF test)
 
 An end-to-end **Python (FastAPI) + React (Vite)** web application that helps recruiters compare candidate resumes (PDF or text) against Job Descriptions — delivering an honest, transparent match score, exact skill gaps, 3 tailored screening questions, and a copy/downloadable 5-line recruiter summary.
 
